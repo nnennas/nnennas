@@ -5,7 +5,7 @@
 <g font-family="Arial,Helvetica,sans-serif">
 <text x="22" y="30" font-size="10" letter-spacing="2" fill="#F2836B" font-weight="bold">05 / CLOUD FINOPS</text>
 <text x="22" y="57" font-size="19" font-weight="bold" fill="#5B2150">AWS cost optimization</text>
-<text x="22" y="84" font-size="13" fill="#7A5A72">$50K+ in under-used resources found.</text><text x="22" y="103" font-size="13" fill="#7A5A72">30–45% lower monthly cloud spend.</text><text x="22" y="122" font-size="13" fill="#7A5A72">7,000+ untagged resources analyzed.</text>
+<text x="22" y="84" font-size="13" fill="#7A5A72">$50K+ in under-used resources found.</text><text x="22" y="103" font-size="13" fill="#7A5A72">$10K+ in projected savings.</text><text x="22" y="122" font-size="13" fill="#7A5A72">5 of 11 idle ECS clusters retired.</text>
 <text x="22" y="170" font-size="10" letter-spacing="1" fill="#C9962B" font-weight="bold">AWS · COST EXPLORER · TRUSTED ADVISOR</text>
 </g>
 <path d="M340 156H472" stroke="#5B2150" stroke-width="1.5" opacity=".5"/><path d="M352 84a22 22 0 0 1 40-16a18 18 0 0 1 32 10a16 16 0 0 1 2 32h-70a16 16 0 0 1-4-26z" fill="#F9D5E7" stroke="#8E3B7C" stroke-width="2"/><rect x="350" y="126" width="14" height="30" rx="3" fill="#8E3B7C"/><rect x="372" y="130" width="14" height="26" rx="3" fill="#E86AA6"/><rect x="394" y="136" width="14" height="20" rx="3" fill="#E86AA6"/><rect x="416" y="141" width="14" height="15" rx="3" fill="#F2836B"/><rect x="438" y="145" width="14" height="11" rx="3" fill="#F2836B"/><path d="M440 60L462 92" stroke="#C9962B" stroke-width="2.5" stroke-linecap="round"/><path d="M452 92h10v-10" fill="none" stroke="#C9962B" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>

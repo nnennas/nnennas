@@ -2,7 +2,7 @@
 <p align="center"><strong>PhD Student · Healthcare, Business & Cloud Analytics · MPH, MSBA</strong></p>
 
 <p align="center">
-  <a href="https://innenna07.wixsite.com/nnennais"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
+  <a href="https://nnennas.github.io"><strong>Portfolio ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.linkedin.com/in/nnenna-ifeanyi-mph"><strong>LinkedIn ↗</strong></a> &nbsp; · &nbsp;
   <a href="https://www.kaggle.com/nnennaifeanyi"><strong>Kaggle ↗</strong></a> &nbsp; · &nbsp;
   <a href="mailto:innenna07@yahoo.com"><strong>Email ↗</strong></a>
@@ -28,7 +28,7 @@ I connect data with decision-making. With nearly four years in clinical research
 | [EPA Fuel Economy Analysis](https://github.com/nnennas/Fuel-Economy-Analysis) | Multiple linear regression on 38,113 vehicles to model annual fuel cost and fuel economy score |
 | [Greece Economic Trends](https://innenna07.wixsite.com/nnennais/portfolio-collections/my-portfolio/greece-economic-trends-analysis) | GDP, inflation and unemployment benchmarked against seven economies to assess business expansion |
 | Clinical Research Data — Cincinnati Children's | IMPRINT, PREVAIL and STARDUST studies; REDCap databases, SAS and R edit checks, tables, listings and figures |
-| AWS Cost Optimization — GE Appliances | Found $50K+ in under-used resources; right-sizing and de-provisioning cut monthly spend 30–45% in targeted units |
+| AWS Cost Optimization — GE Appliances | Identified $50K+ in under-used resources; $10K+ projected savings; 7,000+ resources tagged; 5 of 11 idle ECS clusters retired |
 | Data Quality & Dashboards — K-12 Data Solutions | Validation and anomaly detection on 10,000+ records; Tableau and Power BI KPI reporting on 100K+ breach records |
 
 ## Technical toolkit
@@ -48,9 +48,10 @@ I connect data with decision-making. With nearly four years in clinical research
 ## Experience
 
 - **Graduate Research Assistant**, Kennesaw State University, School of Data Science and Analytics · Aug 2025–present
+  - Developed a Recency-Aware Multimodal Fusion framework for irregular time series — **PhD-Level Best Poster Award, KSU Analytics Day Spring 2026 (1st of 77)**.
 - **Cloud Cost Optimization Intern**, GE Appliances, a Haier company · May–Aug 2025
-  - Found and analyzed $50K+ in under-used AWS resources; right-sizing and de-provisioning cut monthly cloud spend 30–45% across targeted business units.
-  - Analyzed 7,000+ untagged resources, co-developed standardized tagging workflows and planned the retirement of idle ECS clusters.
+  - Identified $50K+ in under-used AWS resources and designed right-sizing, scheduling and de-provisioning strategies projecting $10K+ in savings.
+  - Brought 7,000+ untagged resources under standardized tagging; retired 5 of 11 idle ECS clusters; set up Cost & Usage dashboards and anomaly alerts.
 - **Data Operations Analyst Intern**, K-12 Data Solutions · Jan–Apr 2025
   - Validated 10,000+ records with anomaly detection; analyzed 100K+ records on publicly disclosed data breaches.
   - Built KPI reports, data models and Tableau / Power BI visualizations for a public-facing database.
@@ -62,17 +63,17 @@ I connect data with decision-making. With nearly four years in clinical research
 
 ## Education
 
-- **PhD, Data Science and Analytics** — Kennesaw State University (in progress)
-- **MS, Business Analytics** — Mercer University, Stetson-Hatcher School of Business
+- **PhD, Data Science and Analytics** — Kennesaw State University (expected May 2029)
+- **MS, Business Analytics** — Mercer University, Stetson-Hatcher School of Business (May 2027)
 - **MPH, Biostatistics** — University of Cincinnati
-- **BS, Biology and Psychology** — Xavier University
+- **BS, Biology (minor in Psychology)** — Xavier University
 
 ## Certifications & honors
 
 **Certifications:** AWS Certified Cloud Practitioner (2025) · Lean Six Sigma Yellow Belt, Mercer University (2025) · SAS Programming 1: Essentials · SAS Programming Base · How to Manage Lean Six Sigma Projects (Parts I & II)
 
-**Honors:** Dwight Tillery Fellowship · Gratitude Award
+**Honors:** PhD-Level Best Poster Award, KSU Analytics Day 2026 (1st of 77) · Dwight Tillery Fellowship · Gratitude Award
 
 **Languages:** English · French and Spanish (limited working)
 
-[Explore my full portfolio →](https://innenna07.wixsite.com/nnennais) &nbsp; · &nbsp; 📫 innenna07@yahoo.com
+[Explore my full portfolio →](https://nnennas.github.io) &nbsp; · &nbsp; 📫 innenna07@yahoo.com
